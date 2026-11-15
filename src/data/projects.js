@@ -3,6 +3,8 @@ import smartExpenseImage from '../assets/projects/smart-expense/dashboard.png';
 import transportaxImage from '../assets/projects/transportax/dashboard.png';
 import portfolioCmsImage from '../assets/projects/professional-portfolio-cms/home.png';
 import haskellInventoryImage from '../assets/projects/haskell-inventory-system/inventory.png';
+import pneumoniaPoster from '../assets/projects/chest-xray-pneumonia-classification/poster-preview.png';
+import tcuPoster from '../assets/projects/tcu-legal-retrieval/poster-preview.png';
 
 /**
  * @typedef {{ pt: string, en: string }} LocalizedText
@@ -94,7 +96,7 @@ export const projects = [
     "image": null,
     "githubUrl": "https://github.com/BoarettoFelipe/ai-shopping-list-agent",
     "status": "portfolio",
-    "featured": true
+    "featured": false
   },
   {
     id: 'home-office-attendance-tracker',
@@ -106,6 +108,32 @@ export const projects = [
     technologies: ['csharp', 'dotnet', 'wpf', 'sqlite', 'dapper', 'closedxml'],
     image: attendanceImage,
     githubUrl: 'https://github.com/BoarettoFelipe/home-office-attendance-tracker',
+    status: 'portfolio',
+    featured: true
+  },
+  {
+    id: 'chest-xray-pneumonia-classification',
+    title: { pt: 'Classificação de Pneumonia em Radiografias Pediátricas', en: 'Pneumonia Classification from Pediatric Chest X-rays' },
+    description: {
+      pt: 'Projeto da disciplina de Visão Computacional da PUCPR que compara uma CNN treinada do zero com uma ResNet-18 pré-treinada e ajustada para classificar radiografias pediátricas de tórax como normais ou com pneumonia.',
+      en: 'PUCPR Computer Vision coursework comparing a CNN trained from scratch with a pretrained ResNet-18 fine-tuned to classify pediatric chest X-rays as normal or showing pneumonia.'
+    },
+    technologies: ['machine-learning', 'computer-vision', 'python', 'pytorch', 'scikit-learn'],
+    image: pneumoniaPoster,
+    githubUrl: 'https://github.com/BoarettoFelipe/chest-xray-pneumonia-classification',
+    status: 'portfolio',
+    featured: true
+  },
+  {
+    id: 'tcu-legal-retrieval',
+    title: { pt: 'Busca de Acórdãos do TCU', en: 'Legal Retrieval for TCU Rulings' },
+    description: {
+      pt: 'Trabalho de conclusão de curso em Ciência da Computação na PUCPR que avalia como a segmentação do texto e a escolha das seções indexadas afetam a busca de acórdãos do TCU. Compara busca lexical com BM25, busca semântica com BGE-M3 e a combinação dos dois métodos.',
+      en: 'PUCPR computer science undergraduate thesis evaluating how text chunking and the choice of indexed sections affect retrieval of rulings from Brazil’s Federal Court of Accounts. It compares BM25 lexical retrieval, BGE-M3 semantic retrieval, and a combination of both methods.'
+    },
+    technologies: ['machine-learning', 'nlp', 'python', 'bge-m3', 'bm25', 'sentence-transformers', 'faiss'],
+    image: tcuPoster,
+    githubUrl: 'https://github.com/BoarettoFelipe/tcu-legal-retrieval',
     status: 'portfolio',
     featured: true
   },
