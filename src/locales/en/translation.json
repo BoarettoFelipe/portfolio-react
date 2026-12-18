@@ -11,7 +11,7 @@
   "certifications_previous": "Previous certifications",
   "certifications_next": "Next certifications",
   "certifications_page": "{{page}} of {{total}}",
-  "hero_subtitle": "Computer Science Student | Software Development, Automation, Data & Cloud Computing",
+  "hero_subtitle": "Software Engineer | Full Stack Development | Artificial Intelligence | Data Engineering",
   "resume_download_button": "Download Resume",
   "contact_title": "Get in Touch",
   "contact_intro": "Feel free to send me a message using the form below or connect with me on other platforms.",
@@ -87,7 +87,7 @@
   "profile_skills_title": "Technical skills",
   "experience_title": "Professional Experience",
   "profile_paragraphs": [
-    "I am a Computer Science student at PUCPR with hands-on experience in software development, process automation, data and digital transformation.",
+    "I am a Computer Science graduate from PUCPR with hands-on experience in software development, process automation, data and digital transformation.",
     "During two years in FORVIA's Next Generation Program, I worked across different Global Business Services (GBS) areas, developing applications, automations and solutions focused on operational efficiency and business support.",
     "I am particularly interested in software engineering, automation, data and cloud computing, especially in building solutions that connect technology with real-world business problems."
   ],
